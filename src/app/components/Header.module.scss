@@ -1,0 +1,70 @@
+.body {
+   display: flex; 
+   justify-content: space-around;
+   align-items: center;
+   width: 100%;
+   z-index: 10;
+   background-color: #272424;
+//    max-width: 1200px;
+   margin: 0 auto;
+//    padding: 20px;
+}
+
+.header {
+    width: 100%; 
+    z-index: 10;
+    position: fixed;
+}
+
+.column {
+    flex: 1 1 auto;
+    padding: 20px;
+    &:first-of-type {
+        padding-left: 37px;
+    }
+
+    &:last-of-type {
+        padding-right: 80px;
+    }
+}
+.BuyLink {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    
+}
+.user {
+    display: block;
+    width: 33px;
+    height: 33px;
+    border-radius: 50%;
+    background-color: rgb(105, 103, 90);
+    cursor: pointer;
+}
+.icon {
+    width: 20px;
+    transition: all 400ms ease;
+    color: rgb(153, 141, 141);
+    &:hover {
+        color: #e58e27;
+        transition: all 400ms ease;
+    }
+}
+
+.Link {
+    display: block;
+    transition: all 400ms ease;
+    margin-right: 20px;
+    &:hover {
+        color: #e58e27;
+        transition: all 400ms ease;
+    }
+}
+
+.navLink {
+    margin-left: 40px;
+    &:hover {
+        color: #e58e27;
+        transition: all 400ms ease;
+    }
+}

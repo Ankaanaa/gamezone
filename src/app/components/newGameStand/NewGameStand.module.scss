@@ -1,0 +1,150 @@
+.stand {
+
+    display: flex;
+}
+.column {
+    width: 1000px;
+    height: 538px;
+    border-radius: 20px;
+    // background-color: rgb(99, 93, 93);
+    flex-basis: 85%;
+    position: relative;
+
+}
+
+.smallStand {
+    display: flex;
+    flex-direction: column;
+}
+.game {
+    max-height: 100px;
+    margin-top: 55px;
+    margin-left: 30px;
+    max-width: 200px;
+    cursor: pointer;
+}
+.items {
+    display: flex;
+    align-items: center;
+}
+.PhotoGame {
+    width: 50px;
+    height: 60px;
+    background-position: 50%;
+    border-radius: 5px;
+    // background-color: gray;
+}
+.NameGame {
+    margin-left: 10px;
+}
+.BigStand {
+    min-width: 1072px;
+    max-height: 618px;
+    background-size: cover;
+    border-radius: 20px;
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+}
+.BigStandWrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2); /* Цветовой слой */
+    mix-blend-mode: multiply; /* Смешиваем цвет с изображением */
+    z-index: 1; /* Этот слой будет поверх изображения */
+}
+
+.BigStandWrapper {
+    position: relative; /* Для позиционирования дочерних элементов */
+    width: 1072px; /* Указываем размеры контейнера */
+    height: 618px;
+    border-radius: 20px; /* Закругление углов */
+    overflow: hidden; /* Чтобы изображение и цвет не выходили за границы */
+}
+.InfoGameBlock {
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+    z-index: 3;
+}
+.smallDescrp {
+    // position: absolute;
+    // bottom: 200px;
+    // left: 50px;
+    font-size: 19px;
+    max-width: 450px;
+    z-index: 3;
+    color: white;
+}
+.button {
+    color: white;
+    z-index: 3;
+    background-color: #e58e27;
+    width: 200px;
+    border-radius: 10px;
+    transition: all 400ms ease;
+    height: 50px;
+    margin-top: 20px;
+    color: #161a1e;
+    font-weight: 700;
+}
+.available {
+    z-index: 3;
+    font-weight: 500;
+    color: white;
+    margin-bottom: 5px;
+}
+.price {
+    z-index: 3;
+
+    color: white;
+    margin-top: 30px;
+}
+.standTwo {
+    width: 1072px;
+    height: 738px;
+    border-radius: 20px;
+    // background-color: rgb(50, 46, 46);
+    background: linear-gradient(270deg, rgb(48, 46, 46), rgb(40, 38, 38));
+    background-size: 200% 100%;
+    animation: Skelet 5s infinite;
+}
+.Image {
+    display: block;
+    min-height: 60px;
+    max-width: 50px;
+    border-radius: 5px;
+}
+.PhotoGameLoad {
+    width: 50px;
+    border-radius: 5px;
+    height: 60px;
+    background: linear-gradient(270deg, rgb(48, 46, 46), rgb(40, 38, 38));
+    background-size: 200% 100%;
+    animation: Skelet 5s infinite;
+}
+// .active {
+//     background: linear-gradient(270deg, rgb(48, 46, 46), rgb(40, 38, 38));
+//     background-size: 200% 100%;
+//     animation: Skelet 7s infinite;
+//     color: red !important;
+// }
+.game :global(.active) {
+    background: linear-gradient(270deg, rgb(48, 46, 46), rgb(40, 38, 38));
+    background-size: 200% 100%;
+    animation: Skelet 7s infinite;
+    color: red !important;
+}
+@keyframes Skelet {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}

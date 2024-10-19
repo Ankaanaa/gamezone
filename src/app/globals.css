@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
+  --background: #242121;
   --foreground: #171717;
 }
 
@@ -15,7 +15,7 @@
 }
 
 body {
-  color: var(--foreground);
+  color: rgb(153, 141, 141);
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -25,3 +25,12 @@ body {
     text-wrap: balance;
   }
 }
+main {
+  width: 100%;
+  max-width: 1300px;
+  border: 1px solid red;
+  margin: 0 auto;
+  height: 900px;
+
+}
+
