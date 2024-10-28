@@ -1,0 +1,89 @@
+.GameC {
+    padding-right: 50px;
+}
+
+.GameC__blockPhoto {
+    width: 100%;
+    border-radius: 20px;
+    height: 500px;
+    background-color: rgba(128, 128, 128, 0.238);
+}
+
+.GameC__gallery {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-top: 30px;
+    position: relative;
+}
+
+.ScrollRight {
+    background-color: rgba(128, 128, 128, 0.273);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    cursor: pointer;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+    padding-top: 2px;
+    bottom: 30%;
+    right: -10px;
+    z-index: 5;
+    // border: 1px solid white;
+
+    :hover {
+        border: 1px solid white;
+        color: white;
+    }
+}
+.ScrollLeft {
+    background-color: rgba(128, 128, 128, 0.273);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    cursor: pointer;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+    padding-top: 2px;
+    bottom: 30%;
+    left: -10px;
+    z-index: 5;
+}
+
+.GameC__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    border-radius: 5px;
+    filter: brightness(0.5);
+
+}
+.GameC__img:hover {
+    filter: brightness(1); /* Убираем затемнение при наведении */
+}
+
+.GameC__fullPhoto {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.GameC__column {
+    cursor: pointer;
+    flex-basis: 19%;
+    border-radius: 5px;
+    filter: brightness(0.5);
+    :hover {
+        border: 1px solid white;
+        .GameC__img {
+            filter: brightness(1.0);
+        }
+    }
+
+
+}

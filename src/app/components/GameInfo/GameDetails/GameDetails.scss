@@ -1,0 +1,42 @@
+.GameDetails {
+    margin-top: 30px;
+    background-color: #9a9a9a14;
+    padding: 20px;
+}
+
+.GameDetails__line {
+    width: 100%;
+    border-bottom: 0.1px solid rgba(128, 128, 128, 0.247);
+    margin-top: 10px;
+}
+
+.GameDetails__column {
+    display: flex;
+    justify-content: space-between;;
+
+    &:first-of-type {
+        margin-top: 0px !important;
+    }
+    margin-top: 25px;
+}
+.GameDetails__icon {
+    display: inline;
+    width: 20px;
+    color: white;
+    &:first-of-type {
+        margin-right: 10px;
+    }
+}
+.GameDetails__info {
+    max-width: 270px;
+}
+
+.GameDetails__detail {
+    color: rgba(255, 255, 255, 0.567);
+    font-size: 19px;
+}
+
+.GameDetails__info {
+    color: white;
+    font-size: 19px;
+}

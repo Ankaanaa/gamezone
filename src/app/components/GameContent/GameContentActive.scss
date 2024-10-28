@@ -1,0 +1,45 @@
+.GameC__column {
+    cursor: pointer;
+    flex-basis: 19%;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    border-radius: 5px;
+    :hover {
+        border: 1px solid white;
+    }
+}
+
+.GameC__column.active {
+    border: 1px solid white;
+    .GameC__img {
+        filter: brightness(1);
+    }
+}
+
+.GameC__img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    border-radius: 5px;
+    filter: brightness(0.5);
+
+}
+.GameC__img:hover {
+    filter: brightness(1); /* Убираем затемнение при наведении */
+}
+
+.GameC__fullPhoto {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    transition: all 400ms ease;
+    transform: translateX(150px);
+    opacity: 0;
+}
+
+.GameC__fullPhoto.actived {
+    opacity: 1;
+    transform: translateX(0px);
+}

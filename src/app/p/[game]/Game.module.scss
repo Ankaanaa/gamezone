@@ -1,0 +1,50 @@
+
+.Game {
+    margin-top: 150px;
+
+    .Game__name {
+        color: white;
+        font-size: 35px;
+        font-weight: 800;
+    }
+    .Game__star {
+        width: 20px;
+        display: block;
+        color: #e58e27;
+    }
+    .Game__body {
+        min-height: 1000px;
+        display: flex;
+    }
+    .Game__content {
+        border: 1px solid blue;
+        // height: 500px;
+        width: 900px;
+        flex-basis: 67%;
+
+    }
+    .Game__info {
+        flex-basis: 33%;
+        // border: 5px solid green;
+        // max-width: 300px;
+
+    }
+    .System {
+        margin-top: 100px;
+    }
+    .Systemh1 {
+        font-size: 30px;
+        font-weight: 700;
+        color: white;
+    }
+    .Game__grade {
+        display: block;
+        margin-left: 10px;
+        font-size: 18px;
+        color: #e58e27;
+    }
+    .Game__Gra {
+        display: flex;
+        align-items: center;
+    }
+}

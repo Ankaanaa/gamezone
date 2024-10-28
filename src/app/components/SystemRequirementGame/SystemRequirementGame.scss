@@ -1,0 +1,57 @@
+.System__wrapper {
+    margin-top: 20px;
+    background-color: #9a9a9a14;
+    padding: 70px;
+    border-radius: 10px;
+
+    .System__windows {
+        display: inline-block;
+        font-size: 22px;
+        transition: all 400ms ease;
+        cursor: pointer;
+        color: white;
+    }
+    .System__mac {
+        display: inline-block;
+        font-size: 22px;
+        transition: all 400ms ease;
+        cursor: pointer;
+        color: white;
+        margin-left: 60px;
+    }
+
+    .System__body {
+        margin-top: 40px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .System__min {
+        font-size: 22px;
+        font-weight: 600;
+        color: white;
+    }
+    .System__info {
+        margin-top: 20px;
+        max-width: 350px;
+    }
+    // .System__column {
+
+    // }
+    .System__tech {
+        color: white;
+        font-size: 20px;
+    }
+}
+
+.System__windows.active {
+    color: #e58e27;
+}
+
+.System__mac.active {
+    color: #e58e27;
+}
+.System__column.mac {
+
+        margin-right: 130px;
+
+}

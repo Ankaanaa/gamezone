@@ -34,8 +34,8 @@ const FullGameStand = (props: any) => {
 	const ShowFullWidthAndHeathGame = Array.isArray(ArrayInfoForBigStand) ? (
 		ArrayInfoForBigStand.map((el: any) => {
 			return (
-				<Link href={`/p/${el.name}`}>
-					<div key={el.id} className={styleStandGame.BigStandWrapper}>
+				<Link key={el.id} href={`/p/${el.name}`}>
+					<div className={styleStandGame.BigStandWrapper}>
 						<Image
 							className={styleStandGame.BigStand}
 							width={1000}

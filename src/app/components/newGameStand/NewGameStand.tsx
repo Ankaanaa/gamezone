@@ -8,8 +8,6 @@ import styleStandGame from './NewGameStand.module.scss'
 const NewGameStand = () => {
 	const [StandGame, setStandGame] = useState<any>([])
 	const [BigStandGame, setBigStandGame] = useState<string | number>(1)
-	const [ArrayInfoForBigStand, setArrayInfoForBigStand] = useState([])
-	const [isLoading, setIsLoading] = useState(true)
 	const intervalRef = useRef<NodeJS.Timeout | null>(null)
 
 	useEffect(() => {

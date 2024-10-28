@@ -1,0 +1,44 @@
+'use client'
+
+import { useMDXComponents } from '@/app/mdx-components'
+import { MDXProvider } from '@mdx-js/react'
+import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote'
+import { serialize } from 'next-mdx-remote/serialize'
+import { useEffect, useState } from 'react'
+import rehypeAutolinkHeadings from 'rehype-autolink-headings'
+import rehypeSlug from 'rehype-slug'
+import remarkGfm from 'remark-gfm'
+import remarkParse from 'remark-parse'
+const DescriptionGameBlock = (props: any) => {
+	const [gameContent, setGameContent] =
+		useState<MDXRemoteSerializeResult | null>(null)
+	useEffect(() => {
+		const ContenGameFetch = async () => {
+			const res = await fetch(`http://localhost:3000/api/${props.name}`)
+			if (!res.ok) {
+				console.error('Error with call Api', res.statusText)
+				return []
+			}
+			const content = await res.json()
+			const mdxContent = await serialize(content.text, {
+				mdxOptions: {
+					remarkPlugins: [remarkGfm, remarkParse],
+					rehypePlugins: [rehypeSlug, rehypeAutolinkHeadings],
+					format: 'mdx',
+				},
+			})
+
+			setGameContent(mdxContent)
+		}
+		ContenGameFetch()
+	}, [])
+	return (
+		<div style={{ marginTop: '50px', width: '850px' }}>
+			<MDXProvider components={useMDXComponents({})}>
+				{gameContent && <MDXRemote {...gameContent} />}
+			</MDXProvider>
+		</div>
+	)
+}
+
+export default DescriptionGameBlock
