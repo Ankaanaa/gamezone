@@ -42,7 +42,7 @@ export async function generateMetadata({
 export default async function Game({ params }: { params: { game: string } }) {
 	const res = await fetch(
 		`http://localhost:3000/api/GameContent/${params.game}`,
-		{ next: { revalidate: 1000 } }
+		{ next: { revalidate: 5000 } }
 	)
 	if (!res.ok) {
 		console.error('Error with call Api', res.statusText)
@@ -75,7 +75,7 @@ export default async function Game({ params }: { params: { game: string } }) {
 					</div>
 				</div>
 				<div className={styleGame.Game__info}>
-					<GameInfo name={game.name} />
+					<GameInfo promo={game.promo} name={game.name} />
 				</div>
 			</div>
 		</div>

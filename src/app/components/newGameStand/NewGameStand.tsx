@@ -73,7 +73,14 @@ const NewGameStand = () => {
 									src={game.img}
 								/>
 							</div>
-							<div className='stand__nameGame'>{game.name}</div>
+							<div
+								className={`stand__nameGame ${
+									Number(BigStandGame) === game.id ? 'gradient' : ''
+								}
+						`}
+							>
+								{game.name}
+							</div>
 						</div>
 					</article>
 				)

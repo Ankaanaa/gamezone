@@ -36,13 +36,15 @@ const FullGameStand = (props: any) => {
 			return (
 				<Link key={el.id} href={`/p/${el.name}`}>
 					<div className={styleStandGame.BigStandWrapper}>
-						<Image
-							className={styleStandGame.BigStand}
-							width={1000}
-							height={550}
-							src={el.img}
-							alt={el.name}
-						/>
+						<div className={styleStandGame.imageBlock}>
+							<Image
+								className={styleStandGame.BigStand}
+								width={1000}
+								height={550}
+								src={el.img}
+								alt={el.name}
+							/>
+						</div>
 						<div className={styleStandGame.InfoGameBlock}>
 							<p className={styleStandGame.available}>
 								{el.available.toUpperCase()}

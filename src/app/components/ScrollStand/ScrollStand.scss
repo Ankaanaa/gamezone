@@ -1,0 +1,52 @@
+.Stand__left {
+    font-size: 23px;
+    display: inline-block;
+    height: 33px;
+    width: 33px;
+    border-radius: 50%;
+    // padding-left: 10px;
+    text-align: center;
+    z-index: 4;
+    background-color: rgb(48, 46, 46);
+    margin-right: 5px;
+}
+
+.Stand__right {
+    font-size: 23px;
+    display: inline-block;
+    height: 33px;
+    width: 33px;
+    border-radius: 50%;
+    // padding-left: 10px;
+    text-align: center;
+    z-index: 4;
+    background-color: rgb(48, 46, 46);
+}
+.Stand__leftTwo {
+    font-size: 23px;
+    display: inline-block;
+    height: 33px;
+    width: 33px;
+    border-radius: 50%;
+    // padding-left: 10px;
+    text-align: center;
+    z-index: 4;
+    background-color: rgb(48, 46, 46);
+    margin-right: 5px; 
+}
+.Stand__rightTwo {
+    font-size: 23px;
+    display: inline-block;
+    height: 33px;
+    width: 33px;
+    border-radius: 50%;
+    // padding-left: 10px;
+    text-align: center;
+    z-index: 4;
+    background-color: rgb(48, 46, 46);
+}
+
+.swiper-button-disabled {
+    opacity: 0.8;      /* Уменьшаем прозрачность */
+    pointer-events: none; /* Отключаем возможность клика */
+  }

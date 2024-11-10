@@ -1,0 +1,115 @@
+.body {
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    z-index: 10;
+    background-color: #272424;
+ //    max-width: 1200px;
+    margin: 0 auto;
+ //    padding: 20px;
+ }
+ 
+ .header {
+     width: 100%; 
+     z-index: 110;
+     position: fixed;
+ }
+ 
+ .column {
+     flex: 1 1 auto;
+     padding: 20px;
+     &:first-of-type {
+         padding-left: 37px;
+     }
+ 
+     &:last-of-type {
+         padding-right: 80px;
+     }
+ }
+ .BuyLink {
+     display: flex;
+     justify-content: end;
+     align-items: center;
+     
+ }
+ .user {
+     display: block;
+     width: 33px;
+     height: 33px;
+     border-radius: 50%;
+     background-color: rgb(105, 103, 90);
+     cursor: pointer;
+ }
+ .icon {
+     width: 20px;
+     transition: all 400ms ease;
+     color: rgb(153, 141, 141);
+     &:hover {
+         color: #e58e27;
+         transition: all 400ms ease;
+     }
+ }
+ 
+ .Link {
+     display: block;
+     transition: all 400ms ease;
+     margin-right: 20px;
+     &:hover {
+         color: #e58e27;
+         transition: all 400ms ease;
+     }
+ }
+ 
+ .navLink {
+     margin-left: 40px;
+     &:hover {
+         color: #e58e27;
+         transition: all 400ms ease;
+     }
+ }
+.menu {
+    margin-left: 10px;
+}
+ .burgerblock {
+    position: relative;
+    width: 50px;
+    height: 28px;
+    // border: 1px solid gold;
+    ::after {
+        content: '';
+        position: absolute;
+        width: 30px;
+        height: 3px;
+        background-color: white;
+        bottom: -8px;
+        left: 0;
+    }
+    ::before {
+        content: '';
+        position: absolute;
+        width: 30px;
+        height: 3px;
+        background-color: white;
+        top: -8px;
+        left: 0; 
+    }
+ }
+
+ .burgmenuSpan {
+    content: '';
+    width: 30px;
+    height: 3px;
+    top: 50%;
+    transform: scale(1.1);
+    bottom: 0;
+    background-color: white;
+    position: absolute;
+ }
+
+ .menu {
+    // position: relative;
+    // border: 1px solid gold;
+    // height: 30px;
+    // width: 50px;
+ }

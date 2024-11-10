@@ -1,7 +1,6 @@
 import '../../SystemRequirementGame.scss'
 
 const InfoSystem = (props: any) => {
-	console.log(props.OC)
 	return (
 		<div className={`System__column ${props.mac ? 'mac' : ''}`}>
 			<div className='System__items'>

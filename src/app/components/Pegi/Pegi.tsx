@@ -5,7 +5,7 @@ const Pegi18 = () => {
 		<div className='Pegi'>
 			<Image
 				className='Pegi__img'
-				src='https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/PEGI_18.svg/1677px-PEGI_18.svg.png'
+				src='https://i.postimg.cc/Sj095P5W/1677px-PEGI-18-svg.png'
 				width={100}
 				height={100}
 				alt='pegi'

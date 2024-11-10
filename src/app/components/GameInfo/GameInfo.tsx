@@ -20,7 +20,22 @@ const GameInfo = async (props: any) => {
 				<div className={styleGameInfo.Game__Descrp}>{game.smallDesc}</div>
 				{Number(game.rating) === 18 && <Pegi18 />}
 				{Number(game.rating) === 16 && <Pegi16 />}
-				<div className={styleGameInfo.Game__price}>USD {game.price}</div>
+				{/* <div className={styleGameInfo.Game__price}>USD {game.price}</div> */}
+				{props.promo ? (
+					<div className={styleGameInfo.PromoBlock}>
+						<div className={styleGameInfo.oldPrice}>{game.price}$</div>
+						<div className={styleGameInfo.newPrice}>
+							{Math.abs(
+								Number(
+									((game.price * props.promo) / 100 - game.price).toFixed(2)
+								)
+							)}
+							$
+						</div>
+					</div>
+				) : (
+					<div className={styleGameInfo.Game__price}>USD {game.price}</div>
+				)}
 				<button className={styleGameInfo.Game__btn}>Buy Now</button>
 				<GameDetails
 					developer={game.developer}

@@ -1,0 +1,20 @@
+.modal {
+    position: fixed;
+    max-width: 2000px;
+    width: 100%;
+    background-color: #2724244e;
+    height: 100%;
+    z-index: 60;
+    top: 60px;
+    // transform: scale(1.3);
+    transform: translateX(-5000px);
+    opacity: 0;
+    transition: all 400ms ease;
+}
+
+
+.modal.active {
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 400ms ease;
+}

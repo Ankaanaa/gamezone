@@ -1,0 +1,93 @@
+.imgBlock {
+    width: 96px;
+    height: 128px;
+}
+.img {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.nameGame {
+    margin-left: 20px;
+    color: white;
+    font-weight: 700;
+    font-size: 19px;
+}
+
+.title {
+    font-size: 30px;
+    // color: white;
+    font-weight: 600;
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 35%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; /* для современных браузеров */
+    color: transparent; /* для поддержки других браузеров */
+}
+.game {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+    border-radius: 10px;
+    transition: all 400ms ease;
+
+}
+.hover {
+    transition: all 400ms ease;
+    :hover {
+        background-color: rgb(48, 46, 46)
+    } 
+}
+
+.promoPrice {
+    color: white;
+    display: flex;
+    margin-top: 15px;
+    font-size: 19px;
+    margin-left: 20px;
+}
+
+.oldprice {
+    position: relative;
+    color: gray !important;
+    padding-left: 10px;
+    font-size: 19px;
+}
+
+.oldprice::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 15%;
+    width: 50px;
+    height: 2px; /* Толщина линии */
+    background-color: grey;
+    transform: translateY(-50%);
+}
+.price {
+    margin-left: 20px;
+    margin-top: 10px;
+    font-weight: 500;
+    color: white;
+    font-size: 19px;
+}
+.promo {
+    // background-color: #e58e27;
+    
+    background-color: rgba(255, 153, 82, 1);
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 100%);
+    border-radius: 20px;
+    font-size: 14px;
+    padding: 1px;
+    padding-left: 8px;
+    padding-top: 3px;
+    padding-right: 8px;
+}
+
+.promoPriceForGame {
+    padding-left: 10px;
+    font-weight: 500;
+    font-size: 19px;
+}
