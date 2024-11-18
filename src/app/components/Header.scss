@@ -1,0 +1,10 @@
+
+.columnOne {
+
+}
+
+@media(max-width:753px) {
+    .columnOne {
+        display: none;
+    }
+}

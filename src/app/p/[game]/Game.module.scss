@@ -13,21 +13,43 @@
         color: #e58e27;
     }
     .Game__body {
-        min-height: 1000px;
+        height: 100%;
         display: flex;
     }
     .Game__content {
         // border: 1px solid blue;
         // height: 500px;
-        width: 900px;
+        max-width: 900px;
+        width: 100%;
         flex-basis: 67%;
 
+    }
+    @media (min-width: 862px) and  (max-width: 1106px) {
+        .Game__content {
+            max-width: 600px;
+        }
+    }
+    @media (max-width:861px) {
+        .Game__body {
+            align-items: center;
+            flex-direction: column;
+           
+        }
     }
     .Game__info {
         flex-basis: 33%;
         // border: 5px solid green;
         // max-width: 300px;
 
+    }
+    @media (max-width:861px) {
+        .Game__info {
+            order: 1;
+        }
+        .Game__content {
+            order: 2;
+            margin-top: 900px;
+        }
     }
     .System {
         margin-top: 100px;
@@ -46,5 +68,13 @@
     .Game__Gra {
         display: flex;
         align-items: center;
+    }
+}
+@media (max-width:376px) {
+    .Game__content {
+        max-width: 100%;
+    }
+    .Game__body {
+        flex: 1 1 auto;
     }
 }

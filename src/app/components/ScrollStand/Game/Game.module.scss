@@ -38,6 +38,10 @@
         width: 100%;
         :hover {
             filter: brightness(1.2);
+
+            .game__name {
+                font-size: 40px;
+            }
         }
     }
     .game__img {
@@ -60,3 +64,59 @@
         color: white;
         // text-align: end;
     }
+    .wrapper {
+        position: relative;
+        // background-blend-mode: multiply;
+        :hover {
+            .addWishlist {
+                opacity: 1;
+            }  
+        }
+
+    }
+    .addWishlist {
+        position: absolute;
+        opacity: 0;
+        right: 30px;
+        top: 30px;
+        // font-size: 45px;
+        // text-align: center;
+        font-size: 9px;
+        // font-weight: 500;
+        text-align: center;
+        color: white;
+        width: 33px;
+        
+        height: 33px;
+        z-index: 40;
+        background-color: black;
+        border: 1px solid white;
+        border-radius: 50%;
+    }
+    .game__imgblock {
+        // border: 1px solid red;
+        height: 433px;
+        border-radius: 10px;
+        // padding-right: 20px;
+
+        // max-width: 280px;
+        width: 100%;
+        :hover {
+            filter: brightness(1.2);
+
+        }
+    }
+    .svg {
+        font-size: 20px;
+        text-align: center;
+        padding-top: 5px;
+        color: gray;
+    }
+
+    .check {
+        font-size: 20px;
+        color: white;
+        text-align: center;
+        padding-top: 5px; 
+    }
+

@@ -3,9 +3,9 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { useDispatch } from 'react-redux'
+import { useDispatch, useSelector } from 'react-redux'
 import { removeFavorites } from '../lib/features/favorites/favoritesSlice'
-import { AppDispatch } from '../lib/store'
+import { AppDispatch, RootState } from '../lib/store'
 import styleFav from './favorites.module.scss'
 interface Game {
 	id: number
@@ -17,6 +17,8 @@ interface Game {
 }
 
 export default function Favorites() {
+	const game = useSelector((state: RootState) => state.favorites.games)
+	debugger
 	const [games, setGames] = useState<Game[]>([])
 	useEffect(() => {
 		const Local = localStorage.getItem('games')
@@ -30,7 +32,8 @@ export default function Favorites() {
 		setGames(game)
 	}
 	return (
-		<div>
+		<div className={styleFav.games__block}>
+			<div className={styleFav.Wishlist__text}>My Wishlist</div>
 			{games.length ? (
 				<div className={styleFav.games}>
 					{games.map((el: Game) => (

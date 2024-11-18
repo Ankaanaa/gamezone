@@ -1,0 +1,10 @@
+.SwiperMobile {
+    margin-top: 50px;
+    display: none;
+}
+
+@media (max-width:1160px) {
+    .SwiperMobile {
+        display: block;
+    }
+}

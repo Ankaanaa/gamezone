@@ -12,6 +12,7 @@
 .nameGame {
     margin-left: 20px;
     color: white;
+    max-width: 200px;
     font-weight: 700;
     font-size: 19px;
 }
@@ -28,6 +29,7 @@
 }
 .game {
     display: flex;
+    margin-right: 80px;
     align-items: center;
     margin-top: 25px;
     border-radius: 10px;

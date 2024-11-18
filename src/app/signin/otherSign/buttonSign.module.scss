@@ -1,0 +1,29 @@
+.block {
+    // background-color: white;
+    width: 120px;
+    height: 100px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.blockGit {
+    width: 120px;
+    height: 100px;
+    text-align: center;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.logo {
+    border-radius: 10px;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    filter: brightness(1.1);
+    cursor: pointer;
+    transition: all 400ms ease;
+
+    &:hover {
+        filter: brightness(0.9); 
+    }
+}

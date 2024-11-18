@@ -20,6 +20,7 @@ const ScrollStand = (props: any) => {
 					<div className={props.right}>{'>'}</div>
 				</div>
 			</div>
+			{/* <div className={styleScroll.clue}>Add to Wishlist</div> */}
 			<Swiper
 				modules={[Navigation, A11y]}
 				navigation={{

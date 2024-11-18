@@ -722,6 +722,27 @@ The remake replaces the fixed camera with an over-the-shoulder view, allowing yo
 
 You'll be using familiar weapons like the Steel Pipe and Pistol, but the mechanics of using them have been improved.
 You'll be able to avoid enemy attacks with well-timed dodges, use the weapon's sights, and perform other actions that make fighting monsters more exciting and exciting than ever.
+`},
+{game:'Kingdom Come: Deliverance', text:`
+## Game:
+You are Henry, the son of a blacksmith. Caught in the middle of a civil war, you watch helplessly as invaders storm your village and slaughter your friends and family. Narrowly escaping a brutal fate, you take up your sword for vengeance. Avenge the death of your parents and help drive the invaders away!
+
+## Story:
+Located in the heart of Europe, Bohemia is famous for its cultural traditions, silver reserves, and many castles. After the death of its beloved ruler, Emperor Charles IV, the kingdom has fallen into dark times: war, corruption, and discord are tearing this jewel of the Holy Roman Empire apart.
+
+One of Charles's sons, Wenceslas, has inherited the crown. In contrast, Wenceslas is a naive, self-indulgent, and unambitious monarch. His half-brother and King of Hungary, Sigismund the Red Fox, senses weakness in his brother. Under the guise of an act of good will, Sigismund travels to Bohemia and kidnaps his half-brother. Without a king on the throne, Sigismund is free to plunder Bohemia and seize its riches.
+
+In the midst of this chaos, you, Henry, the son of a blacksmith. Your peaceful life is shattered when a mercenary company, under orders from King Sigismund, burns your village to the ground. But fate has a sense of humor, and you are among the few survivors of this massacre.
+
+Without a home, family or future, you find yourself in the service of Lord Radzig Kobyla, who is creating resistance against the invading forces. Destiny draws you into this bloody conflict and throws you into the thick of a raging civil war, where you help fight for the future of Bohemia.
+
+## Features:
+- A huge, realistic open world: magnificent castles, endless fields, and all this in stunning hi-end graphics.
+- Non-linear storyline: complete quests in multiple ways, witnessing the consequences of each decision.
+- Trial by combat: ranged, stealth or melee, the choice of weapons is yours.
+- Character development: improve your skills, get new talent points, upgrade your equipment.
+- Dynamic world: your actions affect the reactions of the people around you. Fight, steal, seduce, threaten, persuade or bribe. It's all up to you.
+- Historical accuracy: meet real historical figures and immerse yourself in the world of medieval Bohemia
 `}
 ]
 
@@ -797,8 +818,7 @@ const GameStore = [
 {id:22, description:`Frostpunk
 `, name:'Frostpunk', position:'column',stand:'MostPlayed', img:'https://i.postimg.cc/DwQYDhbH/Frostpunk-cover-art.jpg', smallDesc:`Frostpunk is the first society survival game. As the ruler of the last city on Earth, you have to manage its infrastructure and people to ensure your society's survival. What will you do when pushed to breaking point? Who will you become in the process?` ,price:'23.99', promo:'', available:'Out now', rating:'none', grade:'4.8', releaseDate: '06/03/21', developer: '11 bit studios', publisher:'11 bit studios', windows:true , mac:false, gallery:gameGallery[21].Frostpunk, SystemRequirmGame:SystemRequirementGame.Frostpunk 
 },
-{id:23, description:`Kingdom Come: Deliverance
-`, name:'Kingdom Come: Deliverance', position:'column',stand:'MostPlayed', img:'https://i.postimg.cc/Hsfkzfqf/z-Vv-Xu-BZKAc-MNvmdg-Ysp4-JSwi-GCk-VLLqb.jpg', smallDesc:`Kingdom Come: Deliverance is a story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices.` ,price:'49.99', promo:'30', available:'Out now', rating:'18', grade:'4.8', releaseDate: '13/02/18', developer: 'Warhorse Studios', publisher:'Prime Matter', windows:true , mac:false, gallery:gameGallery[22].KingdomComeDe, SystemRequirmGame:SystemRequirementGame.KingdomComeDe 
+{id:23, description:`Kingdom Come: Deliverance`, name:'Kingdom Come: Deliverance', position:'column',stand:'MostPlayed', img:'https://i.postimg.cc/Hsfkzfqf/z-Vv-Xu-BZKAc-MNvmdg-Ysp4-JSwi-GCk-VLLqb.jpg', smallDesc:`Kingdom Come: Deliverance is a story-driven open-world RPG that immerses you in an epic adventure in the Holy Roman Empire. Avenge your parents' death as you battle invading forces, go on game-changing quests, and make influential choices.` ,price:'49.99', promo:'30', available:'Out now', rating:'18', grade:'4.8', releaseDate: '13/02/18', developer: 'Warhorse Studios', publisher:'Prime Matter', windows:true , mac:false, gallery:gameGallery[22].KingdomComeDe, SystemRequirmGame:SystemRequirementGame.KingdomComeDe 
 },
 {id:24, description:`Divinity: Original Sin 2 - Definitive Edition
 `, name:'Divinity: Original Sin 2 - Definitive Edition', position:'column',stand:'MostPlayed', img:'https://image.api.playstation.com/cdn/EP3383/CUSA11898_00/qCNa6hRH1XzGkRoUdKnNS0Zon3GMomx3.png', smallDesc:`The famous role-playing game from the developers of Baldur's Gate 3. Assemble a party. Master a powerful combat system. Invite up to three friends with you, but remember that only one of you can become a god.` ,price:'49.99', promo:'', available:'Out now', rating:'18', grade:'5.0', releaseDate: '14/09/17', developer: 'Larian Studios', publisher:'Larian Studios', windows:true , mac:true, gallery:gameGallery[23].DivinityOrgSin2, SystemRequirmGame:SystemRequirementGame.DivinityOrgSin2 

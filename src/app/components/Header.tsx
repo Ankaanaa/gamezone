@@ -3,18 +3,37 @@
 import { faHeart } from '@fortawesome/free-regular-svg-icons'
 import { faCartShopping } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { signOut, useSession } from 'next-auth/react'
+import Image from 'next/image'
 import Link from 'next/link'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { useSelector } from 'react-redux'
+import type { RootState } from '../lib/store'
 import styleHeader from './Header.module.scss'
+import './Header.scss'
 import ModalMenu from './MobileHeader/ModalMenu/ModalMenu'
 const Header = () => {
-	//isActiveMenu={toggleMenu}
+	const favorites = useSelector((state: RootState) => state.favorites.games)
 	const [toggleMenu, setToggleMenu] = useState(false)
+	const [quent, setQuent] = useState<any>('')
+	const session = useSession()
+	useEffect(() => {
+		setQuent(favorites)
+	}, [favorites])
+	// console.log(session)
 	return (
 		<>
 			<header className={styleHeader.header}>
 				<div className={styleHeader.body}>
-					<div className={styleHeader.column}>
+					<div className={styleHeader.Logo}>
+						<Image
+							src='https://i.postimg.cc/bJPsGHdc/LOgGame.png'
+							alt='logo'
+							width={40}
+							height={40}
+						/>
+					</div>
+					<div className={`${styleHeader.columnOne} columnOne`}>
 						<nav>
 							<Link className={styleHeader.navLink} href='#'>
 								Home
@@ -24,6 +43,9 @@ const Header = () => {
 							</Link>
 							<Link className={styleHeader.navLink} href='#'>
 								Streams
+							</Link>
+							<Link className={styleHeader.navLink} href='/Profile'>
+								Profile
 							</Link>
 						</nav>
 					</div>
@@ -37,8 +59,35 @@ const Header = () => {
 							</Link>
 							<Link className={styleHeader.Link} href={`/favorites`}>
 								<FontAwesomeIcon className={styleHeader.icon} icon={faHeart} />
+								<p className={styleHeader.favoritesQuent}>{quent.length}</p>
 							</Link>
-							<div className={styleHeader.user}></div>
+							{session?.data ? (
+								<Link
+									onClick={() => signOut({ callbackUrl: '/' })}
+									className={styleHeader.Sign}
+									href='#'
+								>
+									Sign out
+								</Link>
+							) : (
+								<Link className={styleHeader.Sign} href='/api/auth/signin'>
+									Sign in
+								</Link>
+							)}
+							{session?.data?.user?.image ? (
+								<div className={styleHeader.userAuth}>
+									<Image
+										className={styleHeader.imgUser}
+										src={session.data.user.image}
+										alt='user'
+										width={44}
+										height={44}
+									/>
+								</div>
+							) : (
+								<div className={styleHeader.user}></div>
+							)}
+
 							<div
 								onClick={() => setToggleMenu(!toggleMenu)}
 								className={styleHeader.menu}

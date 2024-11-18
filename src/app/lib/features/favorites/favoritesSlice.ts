@@ -6,7 +6,6 @@ interface Game {
     img: string;
     price: string;
     promo: string;
-    description:string;
 }
 
 interface Games {
@@ -25,10 +24,8 @@ const FavoritesSlice = createSlice({
     },
     reducers: {
         addFavorites: (state, action: PayloadAction<Game>) => {
-            console.log("make")
             const isExist  = state.games.some((el:Game) => el.id === action.payload.id)
             if(!isExist) {
-                debugger
                 state.games.push(action.payload)
                 if (typeof window !== 'undefined') {
                     localStorage.setItem('games', JSON.stringify(state.games))

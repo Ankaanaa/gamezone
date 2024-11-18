@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import localFont from 'next/font/local'
-import Footer from './components/Footer/Footer'
 import Header from './components/Header'
+import HideHeaderFooter from './components/HideHeaderFooter/HideHeaderFooter'
+import { ProviderSession } from './components/SessionProvider/Provider'
 import './globals.css'
 import StoreProvider from './storeProvider'
 Header
@@ -31,12 +32,17 @@ export default function RootLayout({
 			<body
 				className={`${geistSans.variable} ${geistMono.variable} antialiased`}
 			>
-				<Header />
-				{/* <MobileHeader /> */}
-				<main>
-					<StoreProvider>{children}</StoreProvider>
-				</main>
-				<Footer />
+				<div className='wrapper'>
+					<ProviderSession>
+						<StoreProvider>
+							{/* <Header /> */}
+							<HideHeaderFooter>
+								<main>{children}</main>
+							</HideHeaderFooter>
+						</StoreProvider>
+						{/* <Footer /> */}
+					</ProviderSession>
+				</div>
 			</body>
 		</html>
 	)

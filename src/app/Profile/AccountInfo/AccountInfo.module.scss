@@ -1,0 +1,33 @@
+.account_balanceBlock {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.account_balanceText {
+    font-size: 28px;
+    color: white;
+}
+
+.account_balanceMoney {
+    font-size: 28px;
+    color: white;
+}
+
+.account_IdText {
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent !important;
+    background-clip: text;
+    font-size: 20px;
+    font-weight: 600;
+}
+.account_userID {
+    color: white;
+    font-size: 20px;
+}
+
+.account_userBlock {
+    margin-top: 30px;
+}

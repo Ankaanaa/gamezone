@@ -1,0 +1,10 @@
+					<div
+						onClick={e => addWishList(e, !!isWishList[el.id], el)}
+						className={styleCat.addWishlist}
+					>
+						{!isWishList[el.id] ? (
+							<FontAwesomeIcon className={styleCat.svg} icon={faPlus} />
+						) : (
+							<FontAwesomeIcon className={styleCat.check} icon={faCheck} />
+						)}
+					</div>

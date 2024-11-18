@@ -1,14 +1,16 @@
 .Stand {
-    // position: relative;
+    position: relative;
     width: 100%;
     margin-top: 100px;
-    overflow: hidden;
+    // overflow: hidden;
+    overflow: visible;
     .Stand__nav {
     }
     .Stand__body {
         display: flex;
         justify-content: space-between;
     }
+
     
     .Stand__left {
         font-size: 23px;
@@ -66,5 +68,5 @@
     width: 100%;
     margin-top: 30px;
     overflow-x: scroll;
-    overflow-y: hidden;
+    // overflow-y: hidden;
 }

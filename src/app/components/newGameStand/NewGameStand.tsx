@@ -2,8 +2,12 @@
 
 import Image from 'next/image'
 import { useEffect, useRef, useState } from 'react'
+import { A11y, Pagination } from 'swiper/modules'
+import { Swiper, SwiperSlide } from 'swiper/react'
+import 'swiper/swiper-bundle.css'
 import './ChangeStandActive.scss'
 import FullGameStand from './FullGameStand/FullGameStand'
+import MobileStand from './MobileStand/MobileStand'
 import styleStandGame from './NewGameStand.module.scss'
 const NewGameStand = () => {
 	const [StandGame, setStandGame] = useState<any>([])
@@ -87,12 +91,43 @@ const NewGameStand = () => {
 		  })
 		: null
 	return (
-		<section className={styleStandGame.stand}>
-			<div className={styleStandGame.column}>
-				<FullGameStand BigStandGame={BigStandGame} />
-			</div>
-			<div className={styleStandGame.smallStand}>{StandFilterAndMap}</div>
-		</section>
+		<>
+			<section className={styleStandGame.stand}>
+				<div className={styleStandGame.column}>
+					<FullGameStand BigStandGame={BigStandGame} />
+				</div>
+				<div className={styleStandGame.smallStand}>{StandFilterAndMap}</div>
+			</section>
+			<Swiper
+				className={styleStandGame.SwiperMobile}
+				modules={[Pagination, A11y]}
+				spaceBetween={10}
+				pagination={{ clickable: true }}
+				slidesPerGroup={1}
+				slidesPerView={1}
+				watchSlidesProgress={true}
+				onSwiper={swiper => console.log(swiper)}
+			>
+				{Array.isArray(StandGame)
+					? StandGame.filter(
+							(el: any) => el.position.toLowerCase() === 'stand'
+					  ).map((item: any) => {
+							return (
+								<SwiperSlide key={item.id}>
+									<MobileStand
+										available={item.available}
+										promo={item.promo}
+										price={item.price}
+										name={item.name}
+										img={item.img}
+										smallDesc={item.smallDesc}
+									/>
+								</SwiperSlide>
+							)
+					  })
+					: null}
+			</Swiper>
+		</>
 	)
 }
 

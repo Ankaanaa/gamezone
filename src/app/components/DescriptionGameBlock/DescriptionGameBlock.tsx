@@ -9,6 +9,7 @@ import rehypeAutolinkHeadings from 'rehype-autolink-headings'
 import rehypeSlug from 'rehype-slug'
 import remarkGfm from 'remark-gfm'
 import remarkParse from 'remark-parse'
+import style from './desc.module.scss'
 const DescriptionGameBlock = (props: any) => {
 	const [gameContent, setGameContent] =
 		useState<MDXRemoteSerializeResult | null>(null)
@@ -35,7 +36,11 @@ const DescriptionGameBlock = (props: any) => {
 	return (
 		<div style={{ marginTop: '50px', width: '850px' }}>
 			<MDXProvider components={useMDXComponents({})}>
-				{gameContent && <MDXRemote {...gameContent} />}
+				{gameContent && (
+					<div className={style.container}>
+						<MDXRemote {...gameContent} />
+					</div>
+				)}
 			</MDXProvider>
 		</div>
 	)

@@ -1,0 +1,35 @@
+.container {
+    width: 100%;
+}
+
+@media (min-width: 862px) and  (max-width: 1106px) {
+    .container {
+        max-width: 600px;
+    }
+}
+
+@media (max-width:861px) {
+    .container {
+        max-width: 600px;
+       
+    }
+}
+
+@media (max-width:568px) {
+    .container {
+        max-width: 500px;
+       
+    }
+}
+@media (max-width:493px) {
+    .container {
+        max-width: 400px;
+       
+    }
+}
+@media (max-width:391px) {
+    .container {
+        max-width: 300px;
+       
+    }
+}

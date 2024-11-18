@@ -1,0 +1,91 @@
+.socialMedia {
+    border: 1px solid gray;
+    padding: 40px;
+    flex-basis: 48%;
+    max-width: 700px;
+    width: 100%;
+    position: relative;
+    // max-height: 300px;
+    // height: 300px;
+    height: 400px;
+    border-radius: 25px;
+    // background-color: rgba(255, 153, 82, 1);
+    // background-image: linear-gradient(90deg, rgba(255, 118, 132, 0.249) 19%, rgba(128, 128, 128, 0.221) 35%);
+    background: linear-gradient(120deg, rgba(255, 118, 132, 1) -204.74%, #00ff9300);
+}
+@media (max-width:946px) {
+    .socialMedia {
+        flex: 1 1 auto;
+        padding-bottom: 60px;
+        height: 480px !important;
+        max-width: 100% !important;
+        width: 90%;
+        margin-top: 60px;
+    }
+    .socialMedia__button {
+        margin-top: 20px;
+        position: absolute;
+        bottom: -40px;
+    }
+    .socialMedia__button {
+        margin-top: 40px;
+    }
+}
+@media (max-width:450px) {
+    .socialMedia__title {
+        font-size: 27px !important;
+    }
+    .socialMedia__text {
+        font-size: 23px !important;
+        margin-top: 20px;
+    }
+}
+.socialMedia__icon {
+    position: absolute;
+    top: -70px;
+    right: -10px;
+}
+.socialMedia__button {
+    margin-top: 20px;
+    cursor: pointer;
+    width: 170px;
+    background: linear-gradient(120deg, rgb(255, 154, 82) 14.74%, rgb(255, 118, 132));
+    padding: 20px;
+    position: absolute;
+    bottom: 20px;
+
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    max-width: 200px;
+    border-radius: 10px;
+}
+
+.socialMedia__title {
+    font-size: 37px;
+    max-width: 600px;
+    margin-top: 20px;
+    font-weight: 600;
+    color: white;
+}
+.socialMedia__text {
+    color: white;
+    font-size: 30px;
+    font-weight: 500;
+}
+.socialMedia__spantwo{
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent !important;
+    margin-left: 5px;
+    background-clip: text;
+}
+.socialMedia__promo {
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent !important;
+    margin-left: 10px;
+    background-clip: text;
+}

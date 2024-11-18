@@ -1,7 +1,11 @@
 .GameC {
     padding-right: 50px;
 }
-
+@media (max-width:376px) {
+    .GameC {
+        padding-right: 0px;
+    }
+}
 .GameC__blockPhoto {
     width: 100%;
     border-radius: 20px;

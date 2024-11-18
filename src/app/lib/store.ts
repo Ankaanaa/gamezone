@@ -1,9 +1,11 @@
 import { configureStore } from '@reduxjs/toolkit'
 import favoritesReducer from './features/favorites/favoritesSlice'
+import usersReducer from './features/users/usersSlice'
 export const makeStore = () => {
     return configureStore({
         reducer:{
-            favorites:favoritesReducer
+            favorites:favoritesReducer,
+            users:usersReducer,
         }
     })
 }
