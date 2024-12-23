@@ -3,6 +3,7 @@ import GameContent from '@/app/components/GameContent/GameContent'
 import GameInfo from '@/app/components/GameInfo/GameInfo'
 import Star from '@/app/components/Star/Star'
 import SystemRequirementGame from '@/app/components/SystemRequirementGame/SystemRequirementGame'
+import ModalPay from '../ModalPay/ModalPay'
 import styleGame from './Game.module.scss'
 export async function generateStaticParams() {
 	const res = await fetch('http://localhost:3000/api/GameContent')
@@ -47,41 +48,49 @@ export default async function Game({ params }: { params: { game: string } }) {
 		console.error('Error with call Api', res.statusText)
 		return []
 	}
-
 	const game = await res.json()
 	// console.log(game.SystemRequirmGame.Windows)
 	const gallery = game.gallery.split(' ')
 	return (
-		<div className={styleGame.Game}>
-			<h6 className={styleGame.Game__name}>{game.name}</h6>
-			<div className={styleGame.Game__Gra}>
-				{Number(game.grade) > 4.3 && (
-					<>
-						<Star />
-						<p className={styleGame.Game__grade}>{game.grade}</p>
-					</>
-				)}
-			</div>
-			<div className={styleGame.Game__body}>
-				<div className={styleGame.Game__content}>
-					<GameContent gallery={gallery} />
-					<DescriptionGameBlock name={game.name} />
-					<div className={styleGame.System}>
-						<h1 className={styleGame.Systemh1}>
-							{game.name} System Requirements
-						</h1>
-						<SystemRequirementGame name={game.name} />
+		<div className={styleGame.Game__wrapper}>
+			<ModalPay
+				img={game.img}
+				price={game.price}
+				promo={game.promo}
+				name={game.name}
+			/>
+			<div className={styleGame.Game}>
+				<h6 className={styleGame.Game__name}>{game.name}</h6>
+				<div className={styleGame.Game__Gra}>
+					{Number(game.grade) > 4.3 && (
+						<>
+							<Star />
+							<p className={styleGame.Game__grade}>{game.grade}</p>
+						</>
+					)}
+				</div>
+				<div className={styleGame.Game__body}>
+					<div className={styleGame.Game__content}>
+						<GameContent gallery={gallery} />
+						<DescriptionGameBlock name={game.name} />
+						<div className={styleGame.System}>
+							<h1 className={styleGame.Systemh1}>
+								{game.name} System Requirements
+							</h1>
+							<SystemRequirementGame name={game.name} />
+						</div>
+					</div>
+					<div className={styleGame.Game__info}>
+						<GameInfo
+							id={game.id}
+							img={game.img}
+							price={game.price}
+							promo={game.promo}
+							name={game.name}
+						/>
 					</div>
 				</div>
-				<div className={styleGame.Game__info}>
-					<GameInfo
-						id={game.id}
-						img={game.img}
-						price={game.price}
-						promo={game.promo}
-						name={game.name}
-					/>
-				</div>
+				M
 			</div>
 		</div>
 	)

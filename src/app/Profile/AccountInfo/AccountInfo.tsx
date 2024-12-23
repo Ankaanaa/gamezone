@@ -4,7 +4,7 @@ interface props {
 	id: string | undefined
 	email: string | null | undefined
 }
-const AccountInfo = (props: props) => {
+const AccountInfo = (props: any) => {
 	return (
 		<div className={style.account}>
 			<div className={style.account_balanceBlock}>

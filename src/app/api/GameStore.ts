@@ -849,6 +849,8 @@ const GameStore = [
 },
 ]
 
+export const imageCard = ['https://i.postimg.cc/P5Chz3nS/image.jpg' ,'https://i.postimg.cc/SNBqdLQq/Visa9.png', 'https://i.postimg.cc/3xywtJH5/DGN-Acceptance-Mark-2-C-Hrz-CMYK2.jpg', 'https://i.postimg.cc/7L0Zys6K/image.jpg']
+
 
 
 

@@ -36,7 +36,6 @@ const MobileCategoryStand = (props: any) => {
 				},
 			}}
 			watchSlidesProgress={true}
-			onSwiper={swiper => console.log(swiper)}
 		>
 			<SwiperSlide>
 				<CategoryStand

@@ -1,0 +1,37 @@
+
+.PayMethods {
+    margin-top: 50px;
+    margin-left: 20px;
+}
+.PayM_title {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(84, 84, 84);
+}
+.PayM_block {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 70px;
+}
+
+.PayM_methods {
+    margin-top: 30px;
+}
+
+.PayM_userBlock {
+    color: rgba(255, 118, 132, 1);
+}
+.PayM_methods {
+    background-color: rgba(137, 136, 136, 0.092);
+    border-radius: 5px;
+    max-width: 97%;
+}
+.PayM_user {
+    margin-right: 5px;
+}
+.PayM_options {
+    margin-top: 50px;
+}
+.PayM_options__title {
+    font-size: 20px;
+}

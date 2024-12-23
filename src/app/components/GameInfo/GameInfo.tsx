@@ -4,12 +4,12 @@ import Pegi16 from '../Pegi16/Pegi'
 import BtnAddWishList from './BtnAddWishList/BtnAddWishList'
 import GameDetails from './GameDetails/GameDetails'
 import styleGameInfo from './GameInfo.module.scss'
+import PayBtn from './PayBtn/PayBtn'
 const GameInfo = async (props: any) => {
 	const res = await fetch(`http://localhost:3000/api/GameContent/${props.name}`)
 	const game = await res.json()
 	const { id, img, price, name, promo } = props
 	const gameAction = { id, img, price, name, promo }
-
 	return (
 		<div className={styleGameInfo.GameInfo}>
 			<div className={styleGameInfo.Game__BlockPhoto}>
@@ -39,7 +39,7 @@ const GameInfo = async (props: any) => {
 				) : (
 					<div className={styleGameInfo.Game__price}>USD {game.price}</div>
 				)}
-				<button className={styleGameInfo.Game__btn}>Buy Now</button>
+				<PayBtn />
 				<BtnAddWishList {...gameAction} />
 				<GameDetails
 					developer={game.developer}

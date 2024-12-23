@@ -56,7 +56,6 @@ const ScrollStand = (props: any) => {
 					},
 				}}
 				watchSlidesProgress={true}
-				onSwiper={swiper => console.log(swiper)}
 			>
 				{props.game.map((el: any, index: any) => {
 					// debugger

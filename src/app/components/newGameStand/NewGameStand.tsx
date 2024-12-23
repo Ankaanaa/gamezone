@@ -13,7 +13,7 @@ const NewGameStand = () => {
 	const [StandGame, setStandGame] = useState<any>([])
 	const [BigStandGame, setBigStandGame] = useState<string | number>(1)
 	const intervalRef = useRef<NodeJS.Timeout | null>(null)
-
+	const isFirstRender = useRef(true)
 	useEffect(() => {
 		const FetchStandGame = async () => {
 			try {
@@ -22,7 +22,10 @@ const NewGameStand = () => {
 					throw new Error('failed fetch')
 				}
 				const data = await res.json()
-				setStandGame(data)
+
+				setStandGame(
+					data.filter((el: any) => el.position.toLowerCase() === 'stand')
+				)
 			} catch (err) {
 				console.log(err)
 			}
@@ -40,20 +43,51 @@ const NewGameStand = () => {
 		}
 
 		intervalRef.current = setInterval(() => {
-			if (BigStandGame === 6) {
-				setBigStandGame(prev => Number(prev) - 6)
-			}
-			setBigStandGame(prev => Number(prev) + 1)
+			setBigStandGame(prev => {
+				if (prev === 6) return prev - 5
+
+				return Number(prev) + 1
+			})
 		}, 7000)
 	}
-	IntervalChangeGameBigStand()
+
 	useEffect(() => {
+		IntervalChangeGameBigStand()
 		return () => {
 			if (intervalRef.current) {
 				clearInterval(intervalRef.current)
 			}
 		}
 	}, [])
+
+	// useEffect(() => {
+	// 	// Запускаем интервал только один раз, если это первый рендер
+	// 	if (isFirstRender.current) {
+	// 		const intervalChangeGameBigStand = () => {
+	// 			// Очистка старого интервала, если он существует
+	// 			if (intervalRef.current) {
+	// 				clearInterval(intervalRef.current)
+	// 			}
+
+	// 			intervalRef.current = setInterval(() => {
+	// 				if (BigStandGame === 6) {
+	// 					setBigStandGame(prev => Number(prev) - 6)
+	// 				}
+	// 				setBigStandGame(prev => Number(prev) + 1)
+	// 			}, 7000)
+	// 		}
+
+	// 		intervalChangeGameBigStand() // Запуск интервала
+	// 		isFirstRender.current = false // Изменяем флаг после первого рендера
+	// 	}
+
+	// 	// Очистка интервала при размонтировании
+	// 	return () => {
+	// 		if (intervalRef.current) {
+	// 			clearInterval(intervalRef.current)
+	// 		}
+	// 	}
+	// }, [])
 
 	const StandFilterAndMap = Array.isArray(StandGame)
 		? StandGame.filter(
@@ -106,7 +140,6 @@ const NewGameStand = () => {
 				slidesPerGroup={1}
 				slidesPerView={1}
 				watchSlidesProgress={true}
-				onSwiper={swiper => console.log(swiper)}
 			>
 				{Array.isArray(StandGame)
 					? StandGame.filter(

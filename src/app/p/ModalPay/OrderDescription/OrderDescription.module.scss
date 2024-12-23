@@ -1,0 +1,211 @@
+
+.OrderDescription {
+    margin-top: 50px;
+    // margin-left: 20px;
+}
+@media(max-width:759px) {
+    .OrderD__imgBlock{
+        margin-left: 100px;
+    }
+    .OrderD__buyPrice {
+       margin: 0 auto;
+    }
+    .buy {
+        margin: 0 auto !important;
+        padding-top: 10px;
+    }
+    .OrderD__buyPriceEnd {
+        margin: 0 auto;
+    }
+    .OrderD__buyPriceTotal {
+        width: 100%;
+        margin: 0 auto !important;
+        // margin-left:200px !important;
+        text-align: center !important;
+        // text-align: center;
+        // margin-left: 40px;
+        // justify-content: center;
+    }
+    .order {
+        text-align: center;
+    }
+    .Agreement {
+        max-width: 100%;
+    }
+    .OrderD__buyPriceTotal_container {
+        text-align: center !important;
+        margin-left: 20px;
+    }
+}
+.OrderDescription__titleBlock {
+    display: flex;
+    margin-left: 20px;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 350px;
+}
+.closeModal {
+    font-size: 25px;
+    cursor: pointer;
+}
+.OrderD__title {
+    color: rgb(84, 84, 84);
+    font-size: 20px;
+    font-weight: 600;
+}
+.promo {
+    background-color: rgba(255, 153, 82, 1);
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 100%);
+    border-radius: 20px;
+    font-size: 14px;
+    margin-left: 10px;
+    color: white;
+    padding: 1px;
+    padding-left: 4px;
+    padding-top: 3px;
+    padding-right: 8px;
+}
+.OrderD__body {
+    margin-left: 20px;
+    margin-top: 20px;
+    align-items: center;
+    display: flex;
+}
+
+.OrderD__buyPrice {
+    display: flex;
+    justify-content: space-between;
+    max-width: 350px;
+}
+.OrderD__noPromoPrice {
+    margin-left: 10px;
+    font-size: 19px;
+}
+.OrderD__buyPriceTotal {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;  
+    margin: 0 auto;
+    margin-left: 20px;
+    max-width: 350px;
+}
+.OrderD__buyPriceEnd {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    max-width: 350px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid rgba(128, 128, 128, 0.466)
+}
+.OrderD__priceText {
+    font-size: 19px;
+}
+.OrderD__totalPrice {
+    font-size: 19px;
+    color: rgb(128, 126, 126);
+    font-weight: 600;
+}
+.OrderD__imgBlock {
+    width: 100px;
+    height: 160px;
+}
+.OrderD__image {
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.OrderD__promoBlock {
+    display: flex;
+}
+
+.OrderD__newPrice {
+    font-size: 19px;
+    margin-left: 10px;
+}
+
+.OrderD__priceOld {
+    position: relative;
+    color: gray !important;
+    padding-left: 10px;
+    font-size: 19px;
+}
+
+.OrderD__priceOld::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 15%;
+    width: 50px;
+    height: 2px; /* Толщина линии */
+    background-color: grey;
+    transform: translateY(-50%);
+}
+.OrderD__name {
+    padding-left: 10px;
+    font-weight: 600;
+    color: black;
+    font-size: 24px;
+}
+
+.OrderD__PriceBlock {
+    margin-top: 30px;
+}
+
+.Agreement {
+    margin-top: 50px;
+    // max-width: 350px;
+    margin-left: 20px;
+    padding-bottom: 50px;
+    display: flex;
+    // border-bottom: 2px solid transparent;
+    // box-shadow: 0 5px 4px -3px rgba(0, 0, 0, 0.2);
+}
+.shadowLine {
+    width: 100%;
+    height: 2px;
+    margin-top: 30px;
+    border-bottom: 4px solid rgba(128, 128, 128, 0.264);
+    margin-right: 20px;
+    box-shadow: 0 2px 4px -3px rgba(0, 0, 0, 0.056);
+}
+
+.checkbox {
+    width: 30px;
+    height: 25px;
+}
+.agreement__text {
+    font-size: 19px;
+    margin-left: 5px;
+}
+
+.buy {
+    // display: flex;
+    margin-left: 20px;
+    margin-top: 10px;
+    color: black;
+    max-width: 350px;
+}
+.OrderD__PriceBlock {
+    margin-left: 20px;
+}
+
+.buy__btn {
+    margin-left: 20px;
+    text-align: center;
+    max-width: 350px;
+    width: 100%;
+    background-color: rgba(255, 153, 82, 1);
+    background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 100%);
+    color: black;
+    border-radius: 10px;
+    padding: 20px;
+    font-weight: 600;
+    font-size: 17px;
+    margin-top: 15px;
+    &:hover {
+        background-color: rgba(255, 153, 82, 1);
+        background-image: linear-gradient(90deg, rgba(255, 153, 82, 1) 19%, rgba(255, 118, 132, 1) 35%);  
+        color: white;
+    }
+}

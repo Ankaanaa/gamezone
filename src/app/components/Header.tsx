@@ -41,8 +41,8 @@ const Header = () => {
 							<Link className={styleHeader.navLink} href='#'>
 								Store
 							</Link>
-							<Link className={styleHeader.navLink} href='#'>
-								Streams
+							<Link className={styleHeader.navLink} href='/browse'>
+								Browse
 							</Link>
 							<Link className={styleHeader.navLink} href='/Profile'>
 								Profile

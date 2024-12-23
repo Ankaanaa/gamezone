@@ -1,9 +1,11 @@
 import { auth } from '@/app/auth'
+
 import Image from 'next/image'
 import AccountInfo from './AccountInfo/AccountInfo'
 import stPr from './profile.module.scss'
 export default async function Profile() {
 	const session = await auth()
+	// const session = await auth()
 	const maskEmail = (email: string) => {
 		if (!email) {
 			return null
@@ -43,11 +45,7 @@ export default async function Profile() {
 				)}
 			</div>
 			<div className={stPr.accountInfoTitle}>Account Information</div>
-			<AccountInfo
-				name={session?.user?.name}
-				email={session?.user?.email}
-				id={session?.user?.id}
-			/>
+			<AccountInfo name={session?.user?.name} email={session?.user?.email} />
 			<div className={stPr.emailText}>Email Adress</div>
 			{session?.user?.email && (
 				<div className={stPr.userEmail}>{maskEmail(session?.user?.email)}</div>

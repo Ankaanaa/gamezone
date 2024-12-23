@@ -2,6 +2,7 @@ import CategoryStand from './components/CategoryStand/CategoryStand'
 import MobileCategoryStand from './components/MobileCategoryStand/MobileCategoryStand'
 import NewGameStand from './components/newGameStand/NewGameStand'
 import ScrollStand from './components/ScrollStand/ScrollStand'
+import SearchGame from './components/SearchGame/SearchGame'
 import SocialMedia from './components/SocialMedia/SocialMedia'
 import './globals.css'
 import styleMain from './Main.module.scss'
@@ -37,6 +38,7 @@ export default async function Home() {
 	}
 	return (
 		<div className={styleMain.main}>
+			<SearchGame />
 			<NewGameStand />
 			<ScrollStand
 				right={StandRight}
