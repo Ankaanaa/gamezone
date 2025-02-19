@@ -1,9 +1,19 @@
+import SearchGame from '../components/SearchGame/SearchGame'
+import Filter from './Filter/Filter'
+import ShowGame from './Showgame/ShowGame'
 import style from './browse.module.scss'
-
 export default function Browse() {
 	return (
 		<div className={style.browse}>
-			<div>1</div>
+			<SearchGame />
+			<div className={style.browse__content}>
+				<div className={style.browse__column__1}>
+					<Filter />
+				</div>
+				<div className={style.browse__column__2}>
+					<ShowGame />
+				</div>
+			</div>
 		</div>
 	)
 }

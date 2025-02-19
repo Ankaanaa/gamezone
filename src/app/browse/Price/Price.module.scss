@@ -1,0 +1,27 @@
+.price {
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    align-items: center;
+}
+.price__input {
+    background-color: #292a2b;
+    width: 70px;
+    padding-left: 20px;
+    color: white;
+    height: 40px;
+    border-radius: 20px;
+}
+.price__block {
+    position: relative;
+}
+.price__label {
+    position: absolute;
+    color: white;
+    left: 10px;
+    top: 9px;
+}
+.price__w {
+    color: white;
+    font-size: 20px;
+}

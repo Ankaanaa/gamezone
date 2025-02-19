@@ -4,5 +4,22 @@
     max-width: 1400px;
     margin: 0 auto;
     margin-top: 100px;
-    border: 1px solid red;
+    margin-bottom: 30px;
+
+}
+
+.browse__content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.browse__column__1 {
+    flex-basis: 23%;
+    border-radius: 15px;
+    background-color: #202224;
+    background-image: linear-gradient(90deg, rgb(46, 43, 43) 19%, #383838 100%);
+}
+.browse__column__2 {
+    flex-basis: 75%;
+    border: 1px solid blue;
 }
