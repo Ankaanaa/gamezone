@@ -60,35 +60,6 @@ const NewGameStand = () => {
 		}
 	}, [])
 
-	// useEffect(() => {
-	// 	// Запускаем интервал только один раз, если это первый рендер
-	// 	if (isFirstRender.current) {
-	// 		const intervalChangeGameBigStand = () => {
-	// 			// Очистка старого интервала, если он существует
-	// 			if (intervalRef.current) {
-	// 				clearInterval(intervalRef.current)
-	// 			}
-
-	// 			intervalRef.current = setInterval(() => {
-	// 				if (BigStandGame === 6) {
-	// 					setBigStandGame(prev => Number(prev) - 6)
-	// 				}
-	// 				setBigStandGame(prev => Number(prev) + 1)
-	// 			}, 7000)
-	// 		}
-
-	// 		intervalChangeGameBigStand() // Запуск интервала
-	// 		isFirstRender.current = false // Изменяем флаг после первого рендера
-	// 	}
-
-	// 	// Очистка интервала при размонтировании
-	// 	return () => {
-	// 		if (intervalRef.current) {
-	// 			clearInterval(intervalRef.current)
-	// 		}
-	// 	}
-	// }, [])
-
 	const StandFilterAndMap = Array.isArray(StandGame)
 		? StandGame.filter(
 				(item: any) => item.position.toLowerCase() === 'stand'

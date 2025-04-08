@@ -5,8 +5,8 @@ import GithubSign from './otherSign/githubSign'
 import stSign from './signin.module.scss'
 export default function Signin() {
 	const [isRegistering, setIsRegistering] = useState(false)
-	const [email, setEmail] = useState('') // Состояние для email
-	const [password, setPassword] = useState('') // Состояние для password
+	const [email, setEmail] = useState('')
+	const [password, setPassword] = useState('')
 
 	return (
 		<div className={stSign.body}>
