@@ -10,10 +10,9 @@ import FullGameStand from './FullGameStand/FullGameStand'
 import MobileStand from './MobileStand/MobileStand'
 import styleStandGame from './NewGameStand.module.scss'
 const NewGameStand = () => {
-	const [StandGame, setStandGame] = useState<any>([])
+	const [StandGame, setStandGame] = useState([])
 	const [BigStandGame, setBigStandGame] = useState<string | number>(1)
 	const intervalRef = useRef<NodeJS.Timeout | null>(null)
-	const isFirstRender = useRef(true)
 	useEffect(() => {
 		const FetchStandGame = async () => {
 			try {

@@ -45,7 +45,7 @@ export default async function Profile() {
 				)}
 			</div>
 			<div className={stPr.accountInfoTitle}>Account Information</div>
-			<AccountInfo name={session?.user?.name} email={session?.user?.email} />
+			<AccountInfo />
 			<div className={stPr.emailText}>Email Adress</div>
 			{session?.user?.email && (
 				<div className={stPr.userEmail}>{maskEmail(session?.user?.email)}</div>

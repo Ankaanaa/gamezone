@@ -22,7 +22,7 @@ export const {auth, handlers, signIn, signOut}  = NextAuth({
         email:{label:'email', type:'email', required: true},
         password:{label:'password', type:'password', required:true},
       },
-      async authorize(credentials) {
+      async authorize() {
         return null
       },
     })
