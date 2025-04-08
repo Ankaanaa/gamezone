@@ -2,7 +2,7 @@ import SearchGame from '../components/SearchGame/SearchGame'
 import Filter from './Filter/Filter'
 import ShowGame from './Showgame/ShowGame'
 import style from './browse.module.scss'
-export default async function Browse() {
+export default function Browse() {
 	return (
 		<div className={style.browse}>
 			<SearchGame />
