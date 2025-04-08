@@ -7,10 +7,12 @@ import InfoSystem from './InfoSystem/InfoSystem'
 const WindowsSystemReq = (props: any) => {
 	const [windows, setWindows] = useState<any>({})
 	useEffect(() => {
+		const baseUrl =
+			process.env.NODE_ENV === 'development'
+				? 'http://localhost:3000' // Для разработки
+				: process.env.NEXT_PUBLIC_SITE_URL
 		const FetchDate = async () => {
-			const res = await fetch(
-				`http://localhost:3000/api/GameContent/${props.name}`
-			)
+			const res = await fetch(`${baseUrl}/api/GameContent/${props.name}`)
 			if (!res.ok) {
 				console.error('Error with call Api', res.statusText)
 				return []

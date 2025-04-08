@@ -7,10 +7,12 @@ import InfoSystem from '../WindowsSystemReq/InfoSystem/InfoSystem'
 const MacOSSystemReq = (props: any) => {
 	const [macOSSystem, setMacOSSystem] = useState<any>({})
 	useEffect(() => {
+		const baseUrl =
+			process.env.NODE_ENV === 'development'
+				? 'http://localhost:3000'
+				: process.env.NEXT_PUBLIC_SITE_URL
 		const FetchMacSystem = async () => {
-			const res = await fetch(
-				`http://localhost:3000/api/GameContent/${props.name}`
-			)
+			const res = await fetch(`${baseUrl}/api/GameContent/${props.name}`)
 			if (!res.ok) {
 				console.error('Content not found', res.statusText)
 				return []

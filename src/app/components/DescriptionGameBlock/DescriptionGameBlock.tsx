@@ -14,8 +14,12 @@ const DescriptionGameBlock = (props: any) => {
 	const [gameContent, setGameContent] =
 		useState<MDXRemoteSerializeResult | null>(null)
 	useEffect(() => {
+		const baseUrl =
+			process.env.NODE_ENV === 'development'
+				? 'http://localhost:3000'
+				: process.env.NEXT_PUBLIC_SITE_URL
 		const ContenGameFetch = async () => {
-			const res = await fetch(`http://localhost:3000/api/${props.name}`)
+			const res = await fetch(`${baseUrl}/api/${props.name}`)
 			if (!res.ok) {
 				console.error('Error with call Api', res.statusText)
 				return []

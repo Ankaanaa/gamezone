@@ -9,10 +9,14 @@ const FullGameStand = (props: any) => {
 	const [ArrayInfoForBigStand, setArrayInfoForBigStand] = useState<any>([])
 	const [isLoading, setIsLoading] = useState(true)
 	useEffect(() => {
+		const baseUrl =
+			process.env.NODE_ENV === 'development'
+				? 'http://localhost:3000'
+				: process.env.NEXT_PUBLIC_SITE_URL
 		const FetchBigStandGame = async () => {
 			try {
 				const FindGame = await fetch(
-					`http://localhost:3000/api/StandGame/${props.BigStandGame.toString()}`
+					`${baseUrl}/api/StandGame/${props.BigStandGame.toString()}`
 				)
 				if (!FindGame.ok) {
 					throw new Error('failed fetch')

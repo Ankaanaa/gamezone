@@ -6,7 +6,11 @@ interface Games {
 	img: string
 }
 const SearchGame = async () => {
-	const test = await fetch('http://localhost:3000/api/search')
+	const baseUrl =
+		process.env.NODE_ENV === 'development'
+			? 'http://localhost:3000'
+			: process.env.NEXT_PUBLIC_SITE_URL
+	const test = await fetch(`${baseUrl}/api/search`)
 	if (!test.ok) {
 		console.error('Error with call Api', test.statusText)
 		return []

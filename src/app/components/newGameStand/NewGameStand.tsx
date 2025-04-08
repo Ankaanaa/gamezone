@@ -14,9 +14,13 @@ const NewGameStand = () => {
 	const [BigStandGame, setBigStandGame] = useState<string | number>(1)
 	const intervalRef = useRef<NodeJS.Timeout | null>(null)
 	useEffect(() => {
+		const baseUrl =
+			process.env.NODE_ENV === 'development'
+				? 'http://localhost:3000'
+				: process.env.NEXT_PUBLIC_SITE_URL
 		const FetchStandGame = async () => {
 			try {
-				const res = await fetch('http://localhost:3000/api/StandGame')
+				const res = await fetch(`${baseUrl}/api/StandGame`)
 				if (!res.ok) {
 					throw new Error('failed fetch')
 				}

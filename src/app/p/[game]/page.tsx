@@ -6,7 +6,11 @@ import SystemRequirementGame from '@/app/components/SystemRequirementGame/System
 import ModalPay from '../ModalPay/ModalPay'
 import styleGame from './Game.module.scss'
 export async function generateStaticParams() {
-	const res = await fetch('http://localhost:3000/api/GameContent')
+	const baseUrl =
+		process.env.NODE_ENV === 'development'
+			? 'http://localhost:3000'
+			: process.env.NEXT_PUBLIC_SITE_URL
+	const res = await fetch(`${baseUrl}/api/GameContent`)
 
 	if (!res.ok) {
 		console.error('Error with call Api', res.statusText)
@@ -24,9 +28,11 @@ export async function generateMetadata({
 }: {
 	params: { game: string }
 }) {
-	const res = await fetch(
-		`http://localhost:3000/api/GameContent/${params.game}`
-	)
+	const baseUrl =
+		process.env.NODE_ENV === 'development'
+			? 'http://localhost:3000'
+			: process.env.NEXT_PUBLIC_SITE_URL
+	const res = await fetch(`${baseUrl}/${params.game}`)
 	if (!res.ok) {
 		console.error('Error with call Api', res.statusText)
 		return []
@@ -41,9 +47,11 @@ export async function generateMetadata({
 }
 
 export default async function Game({ params }: { params: { game: string } }) {
-	const res = await fetch(
-		`http://localhost:3000/api/GameContent/${params.game}`
-	)
+	const baseUrl =
+		process.env.NODE_ENV === 'development'
+			? 'http://localhost:3000'
+			: process.env.NEXT_PUBLIC_SITE_URL
+	const res = await fetch(`${baseUrl}/api/GameContent/${params.game}`)
 	if (!res.ok) {
 		console.error('Error with call Api', res.statusText)
 		return []

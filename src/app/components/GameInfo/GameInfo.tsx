@@ -6,7 +6,11 @@ import GameDetails from './GameDetails/GameDetails'
 import styleGameInfo from './GameInfo.module.scss'
 import PayBtn from './PayBtn/PayBtn'
 const GameInfo = async (props: any) => {
-	const res = await fetch(`http://localhost:3000/api/GameContent/${props.name}`)
+	const baseUrl =
+		process.env.NODE_ENV === 'development'
+			? 'http://localhost:3000'
+			: process.env.NEXT_PUBLIC_SITE_URL
+	const res = await fetch(`${baseUrl}/api/GameContent/${props.name}`)
 	const game = await res.json()
 	const { id, img, price, name, promo } = props
 	const gameAction = { id, img, price, name, promo }
