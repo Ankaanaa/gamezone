@@ -1,3 +1,4 @@
+import GameStore from './api/GameStore'
 import CategoryStand from './components/CategoryStand/CategoryStand'
 import MobileCategoryStand from './components/MobileCategoryStand/MobileCategoryStand'
 import NewGameStand from './components/newGameStand/NewGameStand'
@@ -28,13 +29,19 @@ const youtube = {
   span: 'GAMEZONE Production',
   spanTwo: 'games',
 }
+
 export default async function Home() {
-  const baseUrl =
-    process.env.NODE_ENV === 'development'
-      ? 'http://localhost:3000'
-      : process.env.NEXT_PUBLIC_SITE_URL
-  const res = await fetch(`${baseUrl}/api/GameContent`)
-  const game = await res.json()
+  // const baseUrl =
+  //   process.env.NODE_ENV === 'development'
+  //     ? 'http://localhost:3000'
+  //     : process.env.NEXT_PUBLIC_SITE_URL
+  // const res = await fetch(`${baseUrl}/api/GameContent`)
+  // if (!res.ok) {
+  //   const text = await res.text()
+  //   console.log(text)
+  //   throw new Error(`API failed ${res.status}`)
+  // }
+  const game = GameStore
   const filterForCategory = game.filter((el: any) => el.stand === 'TopSeller')
   const FilterMostPlayed = game.filter((el: any) => el.stand === 'MostPlayed')
   const filterTopPlayerRated = game.filter(
